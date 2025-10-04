@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="3419bd8bc35cf210f3aa7a94e40131e6" label="Book Store Lucknow" max_length="40" name="x_1461647_book_s_0_book_store_lucknow" type="collection">
+        <element attributes="encode_utf8=false" label="Customer Name" mandatory="true" max_length="32" name="u_reference_4" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Date" max_length="40" name="u_glide_date_1" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Email Address" mandatory="true" max_length="40" name="u_string_5" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="WorkNote" max_length="40" name="u_string_3" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Status" max_length="40" name="u_choice_6" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Available" sequence="0" value="available"/>
+                <element inactive_on_update="false" label="Unavailable" sequence="1" value="unavailable"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" type="string"/>
+        <index name="index">
+            <element name="u_reference_4"/>
+        </index>
+    </element>
+</database>

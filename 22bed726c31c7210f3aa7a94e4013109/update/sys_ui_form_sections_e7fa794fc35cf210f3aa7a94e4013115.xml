@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="e7fa794fc35cf210f3aa7a94e4013115" sys_domain="global" table="x_1461647_book_s_0_book_store_lucknow" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-04 19:56:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bffa794fc35cf210f3aa7a94e4013118</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1461647_book_s_0_book_store_lucknow" name="x_1461647_book_s_0_book_store_lucknow" sys_domain="global" view="Default view">e7fa794fc35cf210f3aa7a94e4013115</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1461647_book_s_0_book_store_lucknow" sys_domain="global" view="Default view">29c9f507c3d4f210f3aa7a94e40131f6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-04 19:56:00</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1461647_book_s_0_book_store_lucknow</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-04 19:55:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e7fa794fc35cf210f3aa7a94e4013115</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1461647_book_s_0_book_store_lucknow</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Book Store" source="x_1461647_book_s_0">22bed726c31c7210f3aa7a94e4013109</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+            <sys_update_name>sys_ui_form_sections_e7fa794fc35cf210f3aa7a94e4013115</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-04 19:55:59</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

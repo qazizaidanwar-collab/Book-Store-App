@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="12a16b2ac31c7210f3aa7a94e4013190" sys_domain="global" table="x_1461647_book_s_0_online_book_store" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-03 14:07:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>96a16b2ac31c7210f3aa7a94e40131de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1461647_book_s_0_online_book_store" name="x_1461647_book_s_0_online_book_store" sys_domain="global" view="Default view">12a16b2ac31c7210f3aa7a94e4013190</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1461647_book_s_0_online_book_store" sys_domain="global" view="Default view">c95f5766c31c7210f3aa7a94e40131b0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-03 14:07:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-03 14:07:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d2a16b2ac31c7210f3aa7a94e40131df</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1461647_book_s_0_online_book_store" name="x_1461647_book_s_0_online_book_store" sys_domain="global" view="Default view">12a16b2ac31c7210f3aa7a94e4013190</sys_ui_form>
+            <sys_ui_section caption="User details" display_value="User details" name="x_1461647_book_s_0_online_book_store" sys_domain="global" view="Default view">52a16b2ac31c7210f3aa7a94e401318f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-03 14:07:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-03 15:09:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fbefa3eac35c7210f3aa7a94e401319f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1461647_book_s_0_online_book_store" name="x_1461647_book_s_0_online_book_store" sys_domain="global" view="Default view">12a16b2ac31c7210f3aa7a94e4013190</sys_ui_form>
+            <sys_ui_section caption="Detail" display_value="Detail" name="x_1461647_book_s_0_online_book_store" sys_domain="global" view="Default view">f7efa3eac35c7210f3aa7a94e4013145</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-03 15:09:57</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1461647_book_s_0_online_book_store</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-10-03 14:07:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>12a16b2ac31c7210f3aa7a94e4013190</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1461647_book_s_0_online_book_store</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Book Store" source="x_1461647_book_s_0">22bed726c31c7210f3aa7a94e4013109</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+            <sys_update_name>sys_ui_form_sections_12a16b2ac31c7210f3aa7a94e4013190</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-10-03 14:07:34</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

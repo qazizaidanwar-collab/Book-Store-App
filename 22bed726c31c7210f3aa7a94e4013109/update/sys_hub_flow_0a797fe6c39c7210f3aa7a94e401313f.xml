@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version>28000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description>Online Book Store Flow</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>obs_flow</internal_name>
+        <label_cache>[]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>OBS Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 15:51:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0a797fe6c39c7210f3aa7a94e401313f</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_name>OBS Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Book Store" source="x_1461647_book_s_0">22bed726c31c7210f3aa7a94e4013109</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+        <sys_update_name>sys_hub_flow_0a797fe6c39c7210f3aa7a94e401313f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 16:05:32</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-10-03 09:05:23">c8ac732ec39c7210f3aa7a94e40131bc</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_variable_value action="delete_multiple" query="document_key=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=0a797fe6c39c7210f3aa7a94e401313f^sys_idNOT IN4e797fe6c39c7210f3aa7a94e4013141"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>0a797fe6c39c7210f3aa7a94e401313f</id>
+        <name>OBS Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 15:51:36</sys_created_on>
+        <sys_id>4e797fe6c39c7210f3aa7a94e4013141</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 15:51:36</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=4e797fe6c39c7210f3aa7a94e4013141"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=0a797fe6c39c7210f3aa7a94e401313f^sys_idNOT INaef97b2ac39c7210f3aa7a94e4013120,fef97b2ac39c7210f3aa7a94e401315d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="OBS Flow">0a797fe6c39c7210f3aa7a94e401313f</model>
+        <model_id>0a797fe6c39c7210f3aa7a94e401313f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_0a797fe6c39c7210f3aa7a94e401313f</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 15:53:49</sys_created_on>
+        <sys_id>aef97b2ac39c7210f3aa7a94e4013120</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 15:53:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=aef97b2ac39c7210f3aa7a94e4013120"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="OBS Flow">0a797fe6c39c7210f3aa7a94e401313f</model>
+        <model_id>0a797fe6c39c7210f3aa7a94e401313f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_0a797fe6c39c7210f3aa7a94e401313f</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 15:53:50</sys_created_on>
+        <sys_id>fef97b2ac39c7210f3aa7a94e401315d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 15:53:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fef97b2ac39c7210f3aa7a94e401315d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=0a797fe6c39c7210f3aa7a94e401313f^sys_idNOT IN5ef93b2ac39c7210f3aa7a94e401319e"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="OBS Flow">0a797fe6c39c7210f3aa7a94e401313f</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 15:53:48</sys_created_on>
+        <sys_id>5ef93b2ac39c7210f3aa7a94e401319e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 15:54:11</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/91Z227jNhD9FUFPXcAFdPElztuunUUDpAlqe9uHIBUoibSJ0KQrUUq8Qf69pO6WaMcXeZHkyTBJcc4czpwZUfcvOgEuJPqlPmLUxxwzqnd0TDkMKCCz9QqKKS+fCsXcElAfcBas9UsESAg7OgrYcgaXKwI4LAZZ4MNAvzQNo6PHgERwug6vfbGZ2IKC5ca2erZEjP179Zf45+NQ7Lb+e2PQW2DiB5Dql/cPHX0FArELlzZeCrw3mD6mJjYXY2m43wfAh8DwbNO2LMOwLrqm27dd0/JtAF0knlJxoQDLFbTIsZv643KiSgR85pD60C9YapIZQODfUVIOLIRzqU9L8Bzin8Jy15CbBRBB4aEH09nir5Oxlw6jMeBgyoPI41EAc3IY9mCYcuNDBCLCR9WxdMHdKvE3eYQDl+RPMxIt6W1Ki15skB+WGIlCAQKupKsSuzAuo2S6YE+THOR3TBNaMicJ8wAp/gHOA+xGXMJ50Z8A5aHDmQN836lwfqnLjSUvzIdkXNoT43g+h4GD6Sriof7a0cN1OCIgDEvUgi7nv0gaTX3InnYSh1NvX4tA/I4hyWI39AK84l89juM82F87ZRYFERVbOMVBN3MpobY4hBscCsT3LzrK+cucQnkwTSKqMap5USCI45oIGC3fXUtwyiBD10swzzxDU0igxytRhn6E1X9/4jDEdF5BXxhPRprWyboKIWXnNKMPbQpJk/S45k9NUFpQE9NEyIXIMgZSS0zDdpFpDIweQL5tGJ5VUZMmvK24eS1INlQlHzyLorSjJ2Ui7Aqc+ulkDhnVRNor7OPNnMmJeVXJ2knQzJagWa9NdbUPktciotPh8WZg73Ktpsp5zh0ry8CPgXjCz308XGWTR96WU0TYk5DyI6QUsQDOAxZRvy5pck8Ni9+NFS2JqAu8x91myxXab9lBfnlvglrSnocyoOuzSKmNTHcIu9AQCmoL8XR7w6HrAQuhQX8ALbMmpSUwJdrPJaFvREysCrltcqoM+liVKwcI6QkAG6J6MMDT5TSLaaWYpnMfVTafFpA6AnzgECmMDfWcE+zDfK5d6WiYjkuxaF8+0MXQ65mDgTcQ73RCPlAXusDsWj0wHPTti15NPhrgdgHnCq6qgnKTDv2SdzwRJgm2LcLyI516B+97HytFQsi5rKOHtxfJepAaqBR6ebJaImcs0OSpaNflQm0KRdlObhFaazcYXzQaDWH6mxjfMC0b1VtGf1fAafMdkopXmn2o2QLlvfVBtSCJN1k/w4sl7F70hshWyxkaquSshLcd+Ofpi/aMonhrPKoapH2zNlYm/9aO5og8rEVYtdXZ0Yu1RYrZOinW+UixT+7/8jTe+jZ9DNgPXQ+T9uf4osgodBhSij5GWnYzC33NXWt8AQW9RDT9wpQm7bZZhtLuvVEVxbCWdVHtFTxJc93tMdPEhBb8EsfPU/VqoXDuewDoD0CvZ29p5If1ewAVxDc8+Dw18ODoilXBurMQHrZvfU9lKawk32Yw7VnkWvVaXelO81pZ697y+vQqtusWQ4HiI9anWXaLXatHCUdOkvYbyZl9c9ylgFv1r/4t4Nkxu32z3x04LmOPTugYAjXB4ujT/8Ki4hvTXbJE9A7sUZtmS05VSA95YGjBLZ+wDaOikDlfNZ+4graqCiaPabfpRMnULh1Mqd5HBi8+0lfrU7MCYSJO1EmZDlkUJC5PrkZ3k7Hzz9fZ6I+riTO5ms4m16PZ1fjIrKl9oJZ3RFhekKqy6eF/3nfYpu4hAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=0a797fe6c39c7210f3aa7a94e401313f^sys_idNOT IN583abf2ac39c7210f3aa7a94e40131b5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="OBS Flow">0a797fe6c39c7210f3aa7a94e401313f</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 15:54:45</sys_created_on>
+        <sys_id>583abf2ac39c7210f3aa7a94e40131b5</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 15:58:41</sys_updated_on>
+        <ui_id>6daa3a20-18fe-4566-bf71-0fa584806396</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXVPbOhD9KxoPj7nBJCQhPN0Cw5QZWu6QTO9D6WRkSY7VyJYryaSB9r/flS0nzgchvsAUZniBaLWyzq7PWa319d7j1Dv2Ov0jvxuEh7jnt1tt3z9q9ftBux/6R72+f0Cx1/ASHDPwxNHISBjeYpHZ8Q98x+8wpziZYvX3OMZcNImMwYNynQo8+/KoI4m4oIol3vHXbw0vxQp2Mkx5x/crU7tCFThgAlyHch23maV2qI3iydiNL53/oDRKRe3+7YbHfhqWUAYbh1ho1vBinFBspJp5x0ZlYFAM06tEzCoePzW/g02OfN+38yGDCIjd1asMRy4/hTk8wwbD/hkxmXKuJJKcMF3ETlmIM2FOq7bC4So1XCbFEoMDUa6WIouTz0X03vwB5esAS6YBBEttfImZww8HkZxelyjPeZKnwk0KSbCYj7CBhAWZsXjuPSZYDA8axThNIY2jVMlbni8GLHFzLGDQDIWcwqaaj5MmJhZ4E9KJm+dgP8vNX7DiNopP8BhYbIELHvOcEJ5Nufe74emZPhVY60V4kNfRj8yCK4J1YY2KzNglRPHUfIA9b5mL4HfD0f+AbuMU6y7RKCCkwv8If8fqlmvYWm+j/4N+9di/A9KS/Senpxtw1+F/Zzv/neVdAG9fAH63GwTdoNNrL2jVJyHtBWEX90h7QaQpBiAxVpMRsySuKOFgnfQ52roU3wFLSfGLhIiMMvRvCWobTsf8QErBcLJC/SEg3T+3OVnQv/X/6B9xSyavYCUyEsF7FDOE0RySNZqIoRwZ/MIGcY00vK0mGkrEXVSVFQ00kxmKM23AzcCMwWoMPxQjALbpVUR3+Hol5+jgrGcbufImNPn8AsRb63rYWq7kks4qwrvJfL9NUmQx/2V4MosJU1KaABIzySfpjXdTuLGPHO1BugRTI04bxdJAFXPLoyEwdMjJBGi25/6HUlkiKnQi5QTt2b9NCwtFWKOAsQQRkINhtLn8qH9AcZohEjEyQaAgRGQSchXnKqDMgAz0dig4meh85TUbY0VXvK9OBoVhPy0M66XIJWlbEtD+8t7l+FkSUT6sTioeBvRQOkqPTQmpV4V3IOS80SjouMZPV3AjE4uVavtx+OlyUWd7T2wzup1Ou/tqi95bqWlAiSltUSXT1MX2Qr3G4VZmEbqgUnG6VSrduqxr83qH3eefj8UZe12iWEXl+E0lyfL3wekKzc/cDLo4W7Ddf1JX8UFrSThUFl3pIKbcRNATbGgG2q1lXUBrwXMSbtbHxWL6Feik+L6uIZNwwLAi0Tlnwr7qJIuDnNjL8iFQgdVohbSu+3gt7UKetlFOuMc+XbdfhxwueFt55rMqagcEC0VZNmxG5NS0ZrusrkWfiwmnpYOaWioY5aRkj/WlNhoZB6/yAft+rDz5WOF6VBDYxZZv/gLnSmf71QhZalF0FnxnxFSUAAzhCSsaugHwh6FfZde32tSti6be4poXno/HVeprMI9qU6R1rn6671eff1w6zy8RurVUM3+JOEvXnIMIUxxE2bYrzo0+9bi+A8CS6yu3m7UvNw/fLzf/PMVf9HLz239Df7/h3hoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=583abf2ac39c7210f3aa7a94e40131b5"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_0a797fe6c39c7210f3aa7a94e401313f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 15:53:50</sys_created_on>
+        <sys_id>3ef97b2ac39c7210f3aa7a94e401314e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Book Store" source="x_1461647_book_s_0">22bed726c31c7210f3aa7a94e4013109</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 15:53:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_0a797fe6c39c7210f3aa7a94e401313f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 15:53:50</sys_created_on>
+        <sys_id>76f97b2ac39c7210f3aa7a94e4013162</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Book Store" source="x_1461647_book_s_0">22bed726c31c7210f3aa7a94e4013109</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 15:53:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=0a797fe6c39c7210f3aa7a94e401313f"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=0a797fe6c39c7210f3aa7a94e401313f"/>
+</record_update>

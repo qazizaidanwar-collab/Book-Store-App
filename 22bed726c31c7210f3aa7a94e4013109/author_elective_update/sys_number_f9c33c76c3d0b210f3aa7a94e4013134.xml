@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="DELETE">
+        <category display_value="" name="x_1461647_book_s_0_online_book_store">x_1461647_book_s_0_online_book_store</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>OBS</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 20:06:40</sys_created_on>
+        <sys_id>f9c33c76c3d0b210f3aa7a94e4013134</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>OBS</sys_name>
+        <sys_package display_value="Book Store" source="x_1461647_book_s_0">22bed726c31c7210f3aa7a94e4013109</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+        <sys_update_name>sys_number_f9c33c76c3d0b210f3aa7a94e4013134</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 20:06:40</sys_updated_on>
+    </sys_number>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</application>
+        <file_path/>
+        <instance_id>ccd058e22b9f52141c84f9f66e91bf3e</instance_id>
+        <instance_name>dev293133</instance_name>
+        <name>sys_number_f9c33c76c3d0b210f3aa7a94e4013134</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number"><sys_number action="INSERT_OR_UPDATE"><category display_value="" name="x_1461647_book_s_0_online_book_store">x_1461647_book_s_0_online_book_store</category><maximum_digits>7</maximum_digits><number>1000</number><prefix>OBS</prefix><sys_class_name>sys_number</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-10-03 20:06:40</sys_created_on><sys_id>f9c33c76c3d0b210f3aa7a94e4013134</sys_id><sys_mod_count>0</sys_mod_count><sys_name>OBS</sys_name><sys_package display_value="Book Store" source="x_1461647_book_s_0">22bed726c31c7210f3aa7a94e4013109</sys_package><sys_policy/><sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope><sys_update_name>sys_number_f9c33c76c3d0b210f3aa7a94e4013134</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-10-03 20:06:40</sys_updated_on></sys_number></record_update>]]></payload>
+        <payload_hash>80929243</payload_hash>
+        <record_name>OBS</record_name>
+        <reverted_from/>
+        <source>66bed726c31c7210f3aa7a94e401310d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 20:06:41</sys_created_on>
+        <sys_id>2ed370b6c3d0b210f3aa7a94e40131d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199abaf11d90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 20:06:41</sys_updated_on>
+        <type>Number</type>
+        <update_guid>a2d370b615d0b210e5eee5ec8b0040d3</update_guid>
+        <update_guid_history>a2d370b615d0b210e5eee5ec8b0040d3:80929243</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-03 20:12:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_number">sys_number</sys_db_object>
+        <sys_id>1605592918514784b794482565a8eb90</sys_id>
+        <sys_metadata>f9c33c76c3d0b210f3aa7a94e4013134</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>OBS</sys_name>
+        <sys_package display_value="Book Store" source="x_1461647_book_s_0">22bed726c31c7210f3aa7a94e4013109</sys_package>
+        <sys_parent display_value="Online Book Store">a05f5766c31c7210f3aa7a94e4013149</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Book Store">22bed726c31c7210f3aa7a94e4013109</sys_scope>
+        <sys_scope_delete display_value="">2ece1836b7fc4a5ab6153f9a7ddbf1e4</sys_scope_delete>
+        <sys_update_name>sys_number_f9c33c76c3d0b210f3aa7a94e4013134</sys_update_name>
+        <sys_update_version display_value="sys_number_f9c33c76c3d0b210f3aa7a94e4013134">2ed370b6c3d0b210f3aa7a94e40131d3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-03 20:12:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
